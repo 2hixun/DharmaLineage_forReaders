@@ -25,7 +25,7 @@ EDGE_CSV = ROOT / "서역중화해동불조원류-해동원류-Edge.csv"
 TEXT_FIELDS = ["hanzi", "note"]
 # generation은 법맥으로 계산한 값인데 사이트는 이 값이 있으면 "원문 표기"로 보여 주므로 넣지 않는다.
 # 넣지 않으면 사이트가 스스로 세대를 센다.
-OPTIONAL_FIELDS = ["school", "folio", "order",
+OPTIONAL_FIELDS = ["school", "folio", "imageNo", "order",
                    "authorityId", "authorityMatch", "oldLabel"]
 RENAMED = {"birthDate": "birthdate", "deathDate": "deathdate",
            "originAnnotation": "originannotation", "transAnnotation": "transannotation"}
