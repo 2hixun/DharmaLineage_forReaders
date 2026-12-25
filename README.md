@@ -40,6 +40,7 @@ This repository shares node and edge data for 3,321 monks recorded in the *Haedo
 | `school` | 원문의 문파 제목에 따른 소속. 자신이나 가장 가까운 윗대 가운데 문파 제목이 있는 승려를 따름 / Branch, taken from the nearest master (or the monk) with a branch heading in the source |
 | `generation`, `generationBase` | 청허 휴정 또는 부휴 선수에서 몇 번째 대인지(제자가 1). 법맥을 따라 계산한 값 / Generations below Cheongheo or Buhyu (a direct disciple is 1), computed from the lineage |
 | `folio` | 제자로 처음 이름이 실린 면 / Folio where the monk is first listed |
+| `imageNo` | 그 면이 있는 동국대Ⓐ [뷰어](https://kabc.dongguk.edu/viewer/view?itemId=ABC_NC&dataId=ABC_NC_08185_0001)의 이미지 번호. b면은 장 번호에 2를, a면은 1을 더한 값(43b는 `0045`) / Image number of that folio in the Dongguk University viewer |
 | `order` | 나중에 추가된 승려가 형제 제자 사이에서 놓일 자리 / Position among fellow disciples, for monks added later |
 | `authorityId` | [DILA 인명 전거](https://authority.dila.edu.tw/person/) 번호 / Identifier in the DILA person authority database |
 | `authorityMatch` | `confirmed`는 이름이 같고 DILA가 적은 스승(또는 약력)도 맞는 경우, `candidate`는 이름만 같거나 스승 표기가 많이 다른 경우 / `confirmed`: the name and the master (or biography) both agree; `candidate`: only the name agrees |
@@ -59,9 +60,12 @@ This repository shares node and edge data for 3,321 monks recorded in the *Haedo
 
 ### 2026년 12월 교정의 범위 / Scope of the December 2026 Corrections
 
-- 9b부터 86b까지 모든 면을 규장각Ⓑ(가람본) 이미지와 비교했습니다. 손으로 쓴 보충지로 바뀐 77면은 규장각Ⓐ(古1723-1)를 썼습니다.
-- 저본인 동국대Ⓐ(김자현본)는 43b만 직접 확인했습니다. 저본에만 있는 다른 차이는 아직 확인하지 못했습니다.
-- 판독이 확실하지 않아 그대로 둔 글자: 34a 印月▼(忄+夫)特, 41b 雲波飽學, 42a 朱坡秘華, 43a 桂玧·洪坡大有, 49b 頓律·睿彬, 50a 方㴵, 55a 自浻, 58b 灝嵓碧海, 66a 入影震元, 77b 樂蓮蕁守.
+- 9b부터 86b까지 모든 면을 저본인 동국대Ⓐ(김자현본), 규장각Ⓑ(가람본) 이미지와 비교했습니다. 규장각Ⓑ에서 손으로 쓴 보충지로 바뀐 77면과 읽기 어려운 글자는 규장각Ⓐ(古1723-1)도 함께 보았습니다.
+- 판독이 확실하지 않아 그대로 둔 글자: 43a 靈雲桂玧, 49b 睿彬, 66a 入影震元, 77b 蓮坡有岸.
+- 동국대Ⓐ에 누군가 손으로 더 적은 이름과 계보는 데이터에 넣지 않고 `교정기록`에 "손글씨(제외)"로 적었습니다.
+- `교정기록`의 "글자 확인"은 의심스러워 다시 보았으나 고치지 않은 글자, "판독 보류"는 정하지 못한 글자입니다.
+
+*All folios from 9b to 86b were compared with images of the base text (Dongguk Ⓐ) and Kyujanggak Ⓑ. Handwritten additions in Dongguk Ⓐ are left out of the data and listed in the correction log.*
 
 ### 시각화 웹사이트 / Visualization Website
 - `서역중화해동불조원류-해동원류.gephi`는 승려 검색 및 법사(法師)-법제(法弟) 관계 탐색이 가능한 [웹사이트](https://2hixun.github.io/DharmaLineage/)로 발행하였습니다.
